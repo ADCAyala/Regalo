@@ -29,7 +29,7 @@ fun CajaDeRegalo(abrir: () -> Unit){
         modifier = Modifier
             .fillMaxSize()
             .clip(RoundedCornerShape(16.dp))
-            .background(Color(0xFF3C0846))
+            .background(Color(0xFFFB5F8EC))
             .clickable{abrir()}
     ){
         Box(
